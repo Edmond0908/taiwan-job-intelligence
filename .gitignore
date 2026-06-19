@@ -1,0 +1,22 @@
+# Environment
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Airflow
+airflow/logs/
+airflow/airflow.db
+airflow/airflow.cfg
+
+# Output (regenerate with evidence/demand_analysis.py)
+evidence/output/
+
+# OS
+.DS_Store
+Thumbs.db

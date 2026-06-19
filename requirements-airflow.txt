@@ -1,0 +1,8 @@
+# Install separately to avoid dependency conflicts with the main stack:
+#   pip install -r requirements-airflow.txt
+#
+# Airflow 2.8 requires Python 3.8–3.11 and a Linux/macOS environment.
+# On Windows, run inside WSL2 or use the Docker image instead.
+
+-r requirements.txt
+apache-airflow==2.8.0
